@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f4f0e8"/><stop offset="1" stop-color="#d8cbb5"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f9e4a0"/><stop offset=".45" stop-color="#a77c39"/><stop offset=".7" stop-color="#edd18a"/><stop offset="1" stop-color="#aa823f"/></linearGradient>
+    <radialGradient id="gem"><stop stop-color="#fff"/><stop offset=".45" stop-color="#e6d9bb"/><stop offset="1" stop-color="#b59b69"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/><circle cx="400" cy="410" r="300" fill="#fff" opacity=".16"/>
+  <path d="M183 150c6 240 60 357 217 480 157-123 211-240 217-480" fill="none" stroke="url(#gold)" stroke-width="13"/>
+  <path d="M194 153c12 197 79 333 206 440M606 153c-12 197-79 333-206 440" fill="none" stroke="#fff4d0" stroke-width="3" opacity=".85"/>
+  <path d="M363 622l37-42 37 42-37 72z" fill="url(#gem)" stroke="url(#gold)" stroke-width="10"/>
+  <path d="M400 581v120m-37-79h74m-60-20 46 77m-46 0 46-77" fill="none" stroke="#b89960" stroke-width="3"/>
+  <circle cx="400" cy="576" r="12" fill="url(#gold)"/><ellipse cx="400" cy="795" rx="155" ry="24" fill="#806b48" opacity=".12"/>
+  <rect x="15" y="15" width="770" height="970" fill="none" stroke="#fff" stroke-opacity=".56" stroke-width="2"/>
+</svg>
